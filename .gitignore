@@ -1,0 +1,34 @@
+# ---- 本地工具 / 下载（体积大，不上传 GitHub）----
+# Keil MDK 安装包、DFP/CH340 驱动、下载脚本（约 2 GB）
+downloads/
+# 本机 Python 虚拟环境（约 163 MB）
+groundstation/.venv/
+# 烧录用 pyocd 虚拟环境（仅本机使用）
+/tools/
+
+# ---- Python / 编辑器缓存 ----
+__pycache__/
+*.py[cod]
+*.bak
+*.tmp
+serial_log_*.txt
+# 地面站运行时录制的遥测日志（不要提交）
+/groundstation/telemetry.csv
+Thumbs.db
+.DS_Store
+
+# ---- Keil / Arm Compiler 编译中间产物（只保留可直接烧录的 hex/bin）----
+firmware/build_keil/*
+!firmware/build_keil/AEAI_Robot.hex
+firmware/build_armclang/*
+!firmware/build_armclang/firmware.hex
+!firmware/build_armclang/firmware.bin
+# Keil 窗口布局，含本机用户名，不需要提交
+*.uvguix.*
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.map
+*.axf
