@@ -50,19 +50,12 @@ AEAI-final-assessment/
 └── downloads/             Keil MDK 安装包与驱动下载（自用，可 gitignore）
 ```
 
-## 提交到 GitHub
+## 在线仓库
 
-- 仓库只提交代码、工程和文档（`README.md`、`docs/`、`firmware/`、`groundstation/`，含预编译的 `hex/bin`）。`.gitignore` 已排除：`downloads/`（约 2 GB 安装包/驱动，有版权且太大）、`groundstation/.venv/`（约 163 MB）、`__pycache__`、Keil 编译中间产物、`*.uvguix.*` 窗口布局（含本机用户名）。
-- 本机已执行 `git init -b main` 并暂存文件（129 个文件，约 2.43 MB）。配好 Git 用户名/邮箱并建好空的 GitHub 仓库后：
-  ```bash
-  git config user.name "你的GitHub用户名"
-  git config user.email "你的GitHub邮箱"
-  git commit -m "AEAI final assessment: STM32 car firmware + PyQt ground station"
-  git remote add origin https://github.com/<你的GitHub用户名>/<仓库名>.git
-  git push -u origin main
-  ```
-- GitHub 上新建仓库选 **Public**、不要勾选 Add a README/.gitignore/License（空仓库才好直接 push）。若 `git push` 提示登录，浏览器里登录 GitHub 授权即可（或把 `origin` 换成带 Personal Access Token 的 HTTPS 地址）。
-- 验证视频：录好后压成 720p H.264 的 MP4（建议 < 50 MB；GitHub 单文件硬上限 100 MB），放 `docs/demo/` 并在 README 里加链接。视频内容要让评委同时看到**真实小车、验证过程和地面站数据/轨迹**。
+- GitHub 公开仓库：<https://github.com/YIYUYANG168/small-car>
+- 分支 `main`，共 138 个受版本控制的文件；提交作者 `YIYUYANG168 <3508264623@qq.com>`。
+- 仓库只包含代码、Keil 工程、预编译 `hex/bin` 和文档。`.gitignore` 已排除：`downloads/`（约 2 GB Keil 安装包/驱动与本机备份）、`groundstation/.venv/`（约 163 MB）、`groundstation/telemetry.csv`（运行日志）、`__pycache__`、Keil 编译中间产物、`*.uvguix.*` 本机窗口布局。
+- 验证视频：**尚未录制/上传**。录好后压成 720p H.264 的 MP4（建议 < 50 MB；GitHub 单文件上限 100 MB），放 `docs/demo/` 并在 README 里加链接。视频内容要让评委同时看到**真实小车、验证过程和地面站数据/轨迹**。
 - 最后把仓库 URL 发邮件到 `3412142826@qq.com`（任务书要求），邮件里可附一句 commit 号或视频链接。
 
 ## 硬件清单
